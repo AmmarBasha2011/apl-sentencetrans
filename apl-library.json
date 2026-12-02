@@ -1,0 +1,18 @@
+{
+  "name": "sentencetrans",
+  "version": "1.0.0",
+  "title": "مكتبة sentencetrans للغة APL",
+  "description": "تضمينات الجمل والنصوص. كلمات عربية للغة APL تلف حزمة sentence_transformers.",
+  "entry": "sentencetrans_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sentence-transformers"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sentencetrans"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sentencetrans"
+}
