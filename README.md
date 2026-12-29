@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة sentencetrans للغة APL
 
 تضمينات الجمل والنصوص. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sentence_transformers`.
